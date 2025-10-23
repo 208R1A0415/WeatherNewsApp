@@ -1,0 +1,27 @@
+// pluginManagement { includeBuild("../node_modules/@react-native/gradle-plugin") }
+// plugins { id("com.facebook.react.settings") }
+// extensions.configure(com.facebook.react.ReactSettingsExtension){ ex -> ex.autolinkLibrariesFromCommand() }
+// rootProject.name = 'WeatherNewsApp'
+// include ':app'
+// includeBuild('../node_modules/@react-native/gradle-plugin')
+pluginManagement {
+    // This includes the React Native Gradle plugin from the node_modules folder
+    includeBuild("../node_modules/@react-native/gradle-plugin")
+}
+
+plugins {
+    // Apply the React Native settings plugin
+    id("com.facebook.react.settings")
+}
+
+extensions.configure(com.facebook.react.ReactSettingsExtension) { ex ->
+    // This auto-links the libraries from the command line, useful for native dependencies
+    ex.autolinkLibrariesFromCommand()
+}
+
+rootProject.name = 'WeatherNewsApp'  // Set the root project name
+
+include ':app'  // Include the app module
+
+// Include the React Native Gradle plugin
+includeBuild('../node_modules/@react-native/gradle-plugin')
