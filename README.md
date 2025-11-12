@@ -1,4 +1,4 @@
-eather & News App
+Weather & News App
 
 A React Native application that provides **real-time weather updates** and **latest news** based on your location.  
 Built using **React Native CLI**, it integrates **Geolocation**, **Weather API**, and **News API** to offer a personalized experience.
